@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts & processed data
+models/*.npy
+models/*.model
+models/*.model.index
+models/*.model.meta
+models/*.model.data-*
+models/logs/
+models/checkpoint
+
+# Test picture temp folder
+testpicture/*.jpg
+testpicture/*.jpeg
+testpicture/*.png
+
+# Legacy root-level artifacts
+train_data.npy
+test_data.npy
+verify_data.npy
+*.model
+*.model.index
+*.model.meta
+*.model.data-*
+log/
+
+# OS
+.DS_Store
+Thumbs.db
